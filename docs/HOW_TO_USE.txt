@@ -1,0 +1,5 @@
+MantOS PixelSlim - How to Use
+
+1. Choose Input and Output folders.
+2. Enter target Width and Height.
+3. Click Resize & Compress.
